@@ -8,10 +8,8 @@ service areas, and distribution networks.
 - `.env.example` - local PostgreSQL settings template
 - `server.js` - Express server and REST API
 - `public/` - Leaflet map, controls, and styles
-- `data/islamabad_water_supply.geojson` - demonstration facility points
 - `sql/schema.sql` - PostGIS tables and spatial indexes
 - `sql/seed.sql` - synthetic facility, service-area, and network data
-- `documents/` - project reports and guides
 
 ## Spatial queries
 
