@@ -1,0 +1,14 @@
+id,name,facility_type,sector,capacity,status,longitude,latitude,geom_wkt
+1,Sangjani Reservoir,Reservoir,Sangjani,12 MGD,Operational,72.9130,33.6485,"POINT(72.9130 33.6485)"
+2,Islamabad Treatment Plant,Treatment Plant,Sector H-8,40 MGD,Operational,73.0420,33.6660,"POINT(73.0420 33.6660)"
+3,G-9 Tube Well,Tube Well,Sector G-9,1.2 MGD,Operational,73.0305,33.6890,"POINT(73.0305 33.6890)"
+4,F-10 Distribution Point,Distribution Point,Sector F-10,2.0 MGD,Operational,73.0125,33.7020,"POINT(73.0125 33.7020)"
+5,G-11 Reservoir,Reservoir,Sector G-11,8 MGD,Operational,72.9850,33.6730,"POINT(72.9850 33.6730)"
+6,I-8 Tube Well,Tube Well,Sector I-8,1.0 MGD,Maintenance,73.0750,33.6715,"POINT(73.0750 33.6715)"
+7,Blue Area Distribution Point,Distribution Point,Blue Area,3.5 MGD,Operational,73.0650,33.7160,"POINT(73.0650 33.7160)"
+8,Rawal Dam Treatment Plant,Treatment Plant,Rawal Dam,32 MGD,Operational,73.1190,33.6940,"POINT(73.1190 33.6940)"
+9,Bhara Kahu Tube Well,Tube Well,Bhara Kahu,0.8 MGD,Operational,73.1590,33.7390,"POINT(73.1590 33.7390)"
+10,Dhok Kala Khan Reservoir,Reservoir,Dhok Kala Khan,6 MGD,Operational,73.0750,33.6260,"POINT(73.0750 33.6260)"
+11,Tarnol Distribution Point,Distribution Point,Tarnol,1.5 MGD,Operational,72.9430,33.7490,"POINT(72.9430 33.7490)"
+12,Korang Town Tube Well,Tube Well,Korang Town,0.9 MGD,Maintenance,73.1390,33.6810,"POINT(73.1390 33.6810)"
+

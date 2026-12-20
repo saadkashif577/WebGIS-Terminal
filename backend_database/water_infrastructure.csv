@@ -1,0 +1,7 @@
+id,name,network_type,diameter_mm,geom_wkt
+1,Sangjani Main Trunk,Main,900,"LINESTRING(72.913 33.6485,72.950 33.665,72.985 33.673)"
+2,H-8 Main Trunk,Main,750,"LINESTRING(73.042 33.666,73.055 33.690,73.065 33.716)"
+3,G-9 Distribution Line,Distribution,300,"LINESTRING(73.0305 33.689,73.020 33.698,73.0125 33.702)"
+4,Rawal Dam Main Trunk,Main,800,"LINESTRING(73.119 33.694,73.100 33.683,73.075 33.6715)"
+5,Bhara Kahu Distribution Line,Distribution,250,"LINESTRING(73.159 33.739,73.145 33.718,73.119 33.694)"
+6,Korang Town Distribution Line,Distribution,280,"LINESTRING(73.139 33.681,73.125 33.655,73.075 33.626)"

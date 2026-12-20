@@ -1,0 +1,6 @@
+id,name,sector,population,geom_wkt
+1,North Islamabad Service Area,G-11 to F-10,145000,"POLYGON((72.970 33.660,73.025 33.660,73.025 33.725,72.970 33.725,72.970 33.660))"
+2,Central Islamabad Service Area,G-9 to Blue Area,210000,"POLYGON((73.020 33.680,73.080 33.680,73.080 33.735,73.020 33.735,73.020 33.680))"
+3,East Islamabad Service Area,I-8 to Rawal Dam,170000,"POLYGON((73.065 33.625,73.135 33.625,73.135 33.705,73.065 33.705,73.065 33.625))"
+4,South Islamabad Service Area,Dhok Kala Khan,98000,"POLYGON((73.045 33.600,73.105 33.600,73.105 33.650,73.045 33.650,73.045 33.600))"
+
