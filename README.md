@@ -13,10 +13,6 @@ service areas, and distribution networks.
 - `sql/seed.sql` - synthetic facility, service-area, and network data
 - `documents/` - project reports and guides
 
-For a detailed explanation of the architecture, database, APIs, setup, execution,
-testing, and troubleshooting, see
-[FA23-BRG-014_Project_Guide.md](documents/FA23-BRG-014_Project_Guide.md).
-
 ## Spatial queries
 
 The API demonstrates:
