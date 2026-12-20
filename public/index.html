@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Islamabad Water Supply Web GIS</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Group 14 · Web GIS</p>
+        <h1>Islamabad Water Supply and Distribution</h1>
+      </div>
+      <span id="status" class="chip" data-state="loading">Connecting to the database…</span>
+    </header>
+
+    <main class="layout">
+      <aside class="panel">
+        <p class="notice">
+          <strong>Demonstration data:</strong> synthetic facilities, service areas, and network
+          lines for illustrating the Web GIS workflow.
+        </p>
+
+        <section>
+          <h2>Spatial queries</h2>
+          <div class="actions">
+            <button id="nearest-button" type="button" disabled>Find nearest facility</button>
+            <button id="within-button" type="button" disabled>Facilities within 3 km</button>
+            <button id="intersects-button" type="button" disabled>Service areas in view</button>
+            <button id="clear-button" type="button" class="ghost">Clear results</button>
+          </div>
+          <p id="query-status" class="result">Click the map to pick a point, then run a query.</p>
+        </section>
+
+        <section>
+          <h2>Legend</h2>
+          <ul class="legend">
+            <li><i class="dot reservoir"></i> Reservoir</li>
+            <li><i class="dot treatment"></i> Treatment plant</li>
+            <li><i class="dot tube-well"></i> Tube well</li>
+            <li><i class="swatch area"></i> Service area</li>
+            <li><i class="line main"></i> Main pipeline</li>
+            <li><i class="line branch"></i> Branch pipeline</li>
+          </ul>
+        </section>
+      </aside>
+
+      <div id="map" aria-label="Interactive map"></div>
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

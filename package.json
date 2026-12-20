@@ -1,0 +1,14 @@
+{
+  "name": "fa23-brg-014-islamabad-water-supply",
+  "version": "1.0.0",
+  "description": "PostGIS Web GIS for Islamabad water infrastructure and service areas",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.9",
+    "express": "^5.3.0",
+    "pg": "^8.23.1"
+  }
+}
